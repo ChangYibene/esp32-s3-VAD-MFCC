@@ -1,0 +1,9 @@
+# ninja log v6
+144	184	7949224704483719	project_elf_src_esp32s3.c	13743580aafd46d6
+144	184	7949224704483719	D:/ESP32_Projects/voice/sample_project/build/project_elf_src_esp32s3.c	13743580aafd46d6
+126	223	7949224704875764	esp-idf/esp_system/ld/memory.ld	ea125a9b7d29a484
+126	223	7949224704875764	D:/ESP32_Projects/voice/sample_project/build/esp-idf/esp_system/ld/memory.ld	ea125a9b7d29a484
+132	227	7949224704913672	esp-idf/esp_system/ld/sections.ld.in	d76cda49119c647a
+132	227	7949224704913672	D:/ESP32_Projects/voice/sample_project/build/esp-idf/esp_system/ld/sections.ld.in	d76cda49119c647a
+138	475	7949224704960746	partition_table/partition-table.bin	ae15d6a3affcb285
+138	475	7949224704960746	D:/ESP32_Projects/voice/sample_project/build/partition_table/partition-table.bin	ae15d6a3affcb285
